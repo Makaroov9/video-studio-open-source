@@ -1,0 +1,20 @@
+# Direct dependencies (versions this was developed with, Python 3.12, Windows).
+# Install PyTorch with CUDA first, see README.
+accelerate==1.16.0
+auto-editor==29.3.1
+diffusers==0.43.0
+faster-whisper==1.2.1
+librosa==1.0.1
+lupa==2.8
+numpy==2.5.4
+nvidia-cublas-cu12==12.9.2.10
+opencv-contrib-python==5.1.0.95
+opentimelineio==0.18.1
+pillow==13.0.0
+scenedetect==0.7.3
+scikit-learn==1.9.1
+scipy==1.18.1
+sentencepiece==0.2.3
+soundfile==0.14.0
+soxr==1.1.0
+transformers==5.24.0

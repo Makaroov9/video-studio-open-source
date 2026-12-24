@@ -1,0 +1,30 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+tools/py/
+
+# downloaded models and third-party checkouts
+models/
+tools/models/
+tools/reactor-repo/
+
+# your own work: footage, projects, styles, LUTs
+projects/
+styles/
+luts/
+*.mp4
+*.mov
+*.mxf
+*.mkv
+*.wav
+*.mp3
+work/
